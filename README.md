@@ -3,7 +3,7 @@
 
 Este repositório foi criado como parte da tarefa da Semana 2. O objetivo deste projeto é demonstrar o entendimento básico de Git e GitHub.
 
-## 🚀 Funcionamento e Conceitos
+## Funcionamento e Conceitos
 
 Este repositório é gerenciado usando **Git**, um sistema de controle de versão, e está hospedado no **GitHub**.
 
